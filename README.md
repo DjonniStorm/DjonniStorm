@@ -26,5 +26,5 @@ Here are some ideas to get you started:
 
 ![GitHub stats](https://github-stats-extended.vercel.app/api?username=DjonniStorm&theme=tokyonight&show_icons=true)
 ---
-![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=DjonniStorm&size_weight=0.5&count_weight=0.5&langs_count=7&layout=pie&theme=tokyonight)  
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=DjonniStorm&size_weight=0.5&count_weight=0.5&langs_count=8&layout=pie&theme=tokyonight)  
 ![](https://komarev.com/ghpvc/?username=DjonniStorm&color=ff69b4)

@@ -17,9 +17,9 @@ Here are some ideas to get you started:
 -->
 ---
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="svgs/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="svgs/github-snake.svg" />
-  <img alt="github-snake" src="svgs/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="../../raw/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="../../raw/output/github-snake.svg" />
+  <img alt="github-snake" src="../../raw/output/github-snake.svg" />
 </picture>
 
 ---
